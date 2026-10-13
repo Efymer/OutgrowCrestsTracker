@@ -1,5 +1,9 @@
 # Outgrow Crests Tracker
 
+## [v1.1.1](https://github.com/Efymer/OutgrowCrestsTracker/tree/v1.1.1) (2026-10-13)
+
+- Update for World of Warcraft 12.1.5 — v1.1.1
+
 ## [v1.1.0](https://github.com/Efymer/OutgrowCrestsTracker/tree/v1.1.0) (2026-10-06)
 
 - Update for World of Warcraft 12.1.0 and Midnight Season 2 — v1.1.0
