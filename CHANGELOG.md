@@ -1,5 +1,9 @@
 # Outgrow Crests Tracker
 
+## [v1.1.2](https://github.com/Efymer/OutgrowCrestsTracker/tree/v1.1.2) (2026-12-02)
+
+- Update for World of Warcraft 12.1.7 — v1.1.2
+
 ## [v1.1.1](https://github.com/Efymer/OutgrowCrestsTracker/tree/v1.1.1) (2026-10-13)
 
 - Update for World of Warcraft 12.1.5 — v1.1.1
